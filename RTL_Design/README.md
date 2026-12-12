@@ -1,54 +1,54 @@
-\# Digital Design (RTL Design)
+\## Types of Digital Circuits
 
 
 
-\## Introduction
+\### 1. Combinational Circuits
 
-Digital Design is one of the major domains of VLSI engineering. It involves designing digital circuits using Hardware Description Languages (HDLs).
-
-
-
-\## What is RTL?
-
-RTL stands for Register Transfer Level. It describes how data moves between registers and how logical operations are performed.
+The output depends only on the current inputs.
 
 
 
-\## Languages Used
+Examples:
 
-1\. Verilog HDL
+\- Multiplexer
 
-2\. VHDL
+\- Decoder
 
+\- Encoder
 
-
-\## Main Activities
-
-1\. Understanding design specifications.
-
-2\. Writing RTL code.
-
-3\. Designing combinational circuits.
-
-4\. Designing sequential circuits.
-
-5\. Simulating the design.
+\- Adder
 
 
 
-\## Applications
+\### 2. Sequential Circuits
 
-\- Microprocessors
-
-\- Digital signal processors
-
-\- Memory controllers
-
-\- Communication systems
+The output depends on current inputs and previous states.
 
 
 
-\## Conclusion
+Examples:
 
-RTL design is an important step in developing digital integrated circuits.
+\- Flip-flops
+
+\- Counters
+
+\- Registers
+
+\- Shift registers
+
+
+
+\## RTL Design Workflow
+
+
+
+1\. Understand specifications.
+
+2\. Write Verilog code.
+
+3\. Simulate the design.
+
+4\. Verify functionality.
+
+5\. Synthesize the RTL design.
 
